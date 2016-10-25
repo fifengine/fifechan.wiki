@@ -1,11 +1,9 @@
 GNU/Linux
 ---------
-Execute the following lines:
+Execute:
 
 ```
-cmake .
-make
-sudo make install
+mkdir _build; cd _build; cmake ..
 ```
 
 Microsoft Windows
