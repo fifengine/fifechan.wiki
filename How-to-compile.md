@@ -1,11 +1,6 @@
 GNU/Linux
 ---------
-Execute:
-
-```
-mkdir _build; cd _build; cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr ..
-make && sudo make install
-```
+[Link](https://fifengine.github.io/fifengine-docs/developer-manual/en/#_building_fifechan)
 
 Microsoft Windows
 -----------------
